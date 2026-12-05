@@ -1,0 +1,19 @@
+{
+  "name": "sient-search",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "demo": "node server.mjs --demo",
+    "telegram:setup": "node --env-file-if-exists=.env telegram.mjs",
+    "sheets:import": "node --env-file-if-exists=.env import-to-sheets.mjs"
+  },
+  "dependencies": {
+    "@vercel/functions": "^3.12.1",
+    "express": "^5.3.0"
+  }
+}

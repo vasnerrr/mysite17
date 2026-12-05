@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e0f13">
+  <meta name="description" content="Вакансии и сотрудничество в проектах Sient, Курсак и Wisho.">
+  <title>SIENT SEARCH</title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preload" href="/fonts/onest-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body data-demo="false">
+  <header class="topbar">
+    <div class="shell header-inner">
+      <a class="brand" href="#catalog" aria-label="SIENT SEARCH, главная">
+        <svg class="brand-sign" viewBox="0 0 48 48" width="28" height="28" aria-hidden="true">
+          <g fill="#eceef4"><rect x="17" y="10.5" width="13" height="13" rx="2"/><rect x="3" y="24.5" width="13" height="13" rx="2"/><rect x="17" y="24.5" width="13" height="13" rx="2"/></g>
+          <rect x="31" y="10.5" width="13" height="13" rx="2" fill="#3045d9"/>
+        </svg>
+        <span>SIENT <b>SEARCH</b></span>
+      </a>
+      <nav class="navigation" aria-label="Основное меню">
+        <a class="nav-link" data-nav="catalog" href="#catalog"><i class="icon brief" aria-hidden="true"></i><span>Вакансии</span></a>
+        <a class="nav-link" data-nav="projects" href="#projects"><i class="icon grid" aria-hidden="true"></i><span>Проекты</span></a>
+        <a class="nav-link" data-nav="application" href="#application"><i class="icon sheet" aria-hidden="true"></i><span>Анкета</span></a>
+        <a class="nav-link" data-nav="employer" href="#employer"><i class="icon building" aria-hidden="true"></i><span id="nav-employer">Работодателям</span></a>
+      </nav>
+      <button id="header-alert" class="icon-button" type="button" aria-label="Уведомления о вакансиях" title="Уведомления"><i class="icon bell" aria-hidden="true"></i></button>
+    </div>
+  </header>
+  <main class="shell main" id="main" tabindex="-1">
+    <p class="loading" role="status">Загружаем вакансии…</p>
+  </main>
+  <footer class="shell footer">
+    <span>SIENT SEARCH</span>
+    <a href="https://t.me/kemarp" target="_blank" rel="noopener">Связаться с командой</a>
+  </footer>
+  <div id="feedback" class="feedback" aria-live="polite" aria-atomic="true"></div>
+  <noscript>Для работы приложения включите JavaScript.</noscript>
+</body>
+</html>

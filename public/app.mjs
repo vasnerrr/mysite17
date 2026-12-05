@@ -452,11 +452,11 @@ function renderEmployer() {
       ${status}
       <section class="panel how">
         <ol class="how-steps">
-          <li><b>1</b><div><strong>Напишите @kemarp</strong><p>Расскажите о проекте и вакансии. Размещение платное, стоимость и срок обсуждаются в Telegram.</p></div></li>
+          <li><b>1</b><div><strong>Напишите @siemng</strong><p>Расскажите о проекте и вакансии. Размещение платное, стоимость и срок обсуждаются в Telegram.</p></div></li>
           <li><b>2</b><div><strong>Получите приглашение</strong><p>Ссылка открывает кабинет на оплаченный срок. Дата окончания всегда видна в кабинете.</p></div></li>
           <li><b>3</b><div><strong>Публикуйте и разбирайте анкеты</strong><p>Добавьте проект с логотипом, опубликуйте вакансию и отмечайте статус каждой анкеты.</p></div></li>
         </ol>
-        <div class="actions"><a class="btn primary" href="https://t.me/kemarp" target="_blank" rel="noopener">Написать @kemarp</a></div>
+        <div class="actions"><a class="btn primary" href="https://t.me/siemng" target="_blank" rel="noopener">Написать @siemng</a></div>
       </section>
     </div>`);
 }
